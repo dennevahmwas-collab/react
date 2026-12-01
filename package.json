@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "start": "npm --prefix myproject start",
+    "build": "npm --prefix myproject run build"
+  },
+  "dependencies": {
+    "react-bootstrap": "^2.10.10"
+  }
+}
